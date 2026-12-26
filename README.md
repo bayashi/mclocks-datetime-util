@@ -28,7 +28,7 @@ An MCP (Model Context Protocol) server that gives AI assistants the ability to a
 
 ## Prerequisites
 
-- [Node.js](https://nodejs.org/) v18 or later
+- [Node.js](https://nodejs.org/) v24 or later
 
 ## Setup
 

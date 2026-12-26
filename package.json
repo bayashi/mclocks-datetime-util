@@ -27,7 +27,7 @@
   },
   "homepage": "https://github.com/bayashi/mclocks-datetime-util#readme",
   "engines": {
-    "node": ">=18"
+    "node": ">=24"
   },
   "scripts": {
     "start": "node server.js",
